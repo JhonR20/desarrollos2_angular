@@ -1,0 +1,22 @@
+<h1>{{ brand() }}</h1>
+
+<dl>
+  <dt>Marca:</dt>
+  <dd>{{ brand() }}</dd>
+
+  <dt>Año:</dt>
+  <dd>{{ year() }}</dd>
+
+  <dt>Descripción:</dt>
+  <dd>{{ getCarDescription() }}</dd>
+
+  <dt>Estudiante:</dt>
+  <dd>{{ student() }}</dd>
+
+  <dt>Nombre en mayúscula:</dt>
+  <dd>{{ capitalizedStudent() }}</dd>
+</dl>
+
+<button (click)="changeCar()">Cambiar carro</button>
+<button (click)="changeYear()">Cambiar año</button>
+<button (click)="resetForm()">Reset</button>
